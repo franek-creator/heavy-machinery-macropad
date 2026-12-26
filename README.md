@@ -4,7 +4,11 @@ I am building a heavy-machinery style macropad for my daily coding and PC workfl
 > Work in progress, right now I am working on the code for the Raspberry Pi Pico
 ## PCB Preview
 
-![3D ISO View](docs/pcb-3d-iso.png)
+![PCB 3D ISO View](docs/pcb-3d-iso.png)
+
+## Case Preview
+
+![Case 3D ISO View](docs/case-3d-iso.png)
 
 ## Hardware Overview
 - Controller: Raspberry Pi Pico
