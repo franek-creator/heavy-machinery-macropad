@@ -10,6 +10,8 @@ I am building a heavy-machinery style macropad for my daily coding and PC workfl
 
 ![Case 3D ISO View](docs/case-3d-iso.png)
 
+![Case 3D Render View](docs/case-3d-render.png)
+
 ## Hardware Overview
 - Controller: Raspberry Pi Pico
 - Controls & Indicators: MTS-202, Gateron KS9 Blue, Lorlin CK 4-pole 3-way, status LEDs, and analog needle gauge
