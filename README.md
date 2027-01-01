@@ -5,6 +5,11 @@ I am building a heavy-machinery style macropad for my daily coding and PC workfl
 ## PCB Preview
 
 ![PCB 3D ISO View](docs/pcb-3d-iso.png)
+> Note: No pin headers shown on the PCB render are used. Wires are soldered directly to the PCB.
+
+## Wiring Diagram
+
+![Wiring Diagram](docs/wiring-diagram.png)
 
 ## Case Preview
 
