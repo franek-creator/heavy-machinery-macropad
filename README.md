@@ -19,9 +19,9 @@ I am building a heavy-machinery style macropad for my daily coding and PC workfl
 
 ## Repository Structure
 
-- KiCad Source Files: `.kicad_pro`, `.kicad_sch`, and `.kicad_pcb`
-- Documentation & Renders: Schematic export and 3D PCB renders (`docs/`)
-- Manufacturing Files: Gerber and drill files for PCB fabrication
+- KiCad Source Files: (`pcb/`)
+- Documentation & Renders: (`docs/`)
+- Gerber and drill files for PCB fabrication: (`gerbers/`)
 - CAD & 3D Printing files: source files (`cad/`) and printable parts (`stl/`)
 
 ## Author
